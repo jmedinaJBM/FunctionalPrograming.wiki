@@ -1,5 +1,4 @@
 [![][license img]][license]
-<img src="Logo_v4.png" align="right" />
 
 # Progamación Funcional Java
 
